@@ -51,3 +51,13 @@ Department of Electronics and Communication Engineering
 
 ## Outcome
 The project demonstrates that TFT devices can provide a balanced trade-off between performance and power efficiency for analog and RF applications.
+
+
+## Skills Demonstrated
+
+- Semiconductor Device Modeling
+- Silvaco TCAD Simulation
+- DC / AC / RF Characterization
+- Analog Device Analysis
+- RF Performance Evaluation
+- Technical Documentation
