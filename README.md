@@ -61,3 +61,8 @@ The project demonstrates that TFT devices can provide a balanced trade-off betwe
 - Analog Device Analysis
 - RF Performance Evaluation
 - Technical Documentation
+
+
+## Publication
+
+This project was published/presented at **ICARECS 2026 (International Conference on Advanced Research in Engineering and Computer Science)**, recognizing the academic and research contribution of the work.
