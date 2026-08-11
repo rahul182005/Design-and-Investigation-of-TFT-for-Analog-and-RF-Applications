@@ -4,6 +4,15 @@
 ![Application](https://img.shields.io/badge/Application-Analog%20%26%20RF-orange)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
+| Item | Details |
+|------|---------|
+| Institution | SRM Institute of Science and Technology |
+| Department | Electronics and Communication Engineering |
+| Duration | Jan 2026 – May 2026 |
+| Team Size | 3 |
+| Simulation Tool | Silvaco TCAD (ATLAS) |
+| Domain | Semiconductor Device Simulation |
+
 ## Project Overview
 This project presents the design and investigation of a Thin Film Transistor (TFT) for analog and radio-frequency (RF) applications using **Silvaco TCAD** simulation. The work evaluates the electrical performance of the device through DC, AC, and RF analyses.
 
