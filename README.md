@@ -1,4 +1,8 @@
 # Design and Investigation of TFT for Analog and RF Applications
+![Domain](https://img.shields.io/badge/Domain-VLSI-blue)
+![Simulation](https://img.shields.io/badge/Tool-Silvaco%20TCAD-green)
+![Application](https://img.shields.io/badge/Application-Analog%20%26%20RF-orange)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ## Project Overview
 This project presents the design and investigation of a Thin Film Transistor (TFT) for analog and radio-frequency (RF) applications using **Silvaco TCAD** simulation. The work evaluates the electrical performance of the device through DC, AC, and RF analyses.
